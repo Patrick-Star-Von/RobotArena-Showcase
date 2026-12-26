@@ -1,16 +1,16 @@
 # RobotArena
 
-**[实机录像 · 1 分 05 秒](https://raw.githubusercontent.com/Patrick-Star-Von/RobotArena-Showcase/main/Captures/RobotArena-Gameplay.mp4)**　·　[下载 1080p 原片](https://github.com/Patrick-Star-Von/RobotArena-Showcase/releases/download/v1.1.0/RobotArena-Gameplay-1080p.mp4)　·　[Windows x64 试玩版 v1.1.0](https://github.com/Patrick-Star-Von/RobotArena-Showcase/releases/download/v1.1.0/RobotArena-Windows-x64.zip)
+**[实机录像 · 1 分 05 秒 · 9 MB](https://raw.githubusercontent.com/Patrick-Star-Von/RobotArena-Showcase/main/Captures/RobotArena-Gameplay.mp4)**　·　[下载 1080p 原片](https://github.com/Patrick-Star-Von/RobotArena-Showcase/releases/download/v1.1.0/RobotArena-Gameplay-1080p.mp4)　·　[性能实验与数据](Captures/README.md)
 
 Unity 第三人称 Roguelite 动作游戏。每波开战前，从三张随机强化卡中选两张。用战斧连击对付近身的机器人，借掩体避开狙击弹，在第三波迎战机械傀儡。
 
 [![第三波实战片段 · 斧击、狙击预警与机械傀儡](Captures/RobotArena-Combat.webp)](https://raw.githubusercontent.com/Patrick-Star-Von/RobotArena-Showcase/main/Captures/RobotArena-Gameplay.mp4)
 
-<sub>点击动图打开完整录像。00:07 第一波近战　·　00:26 利用掩体周旋　·　00:41 选择强化　·　00:47 机械傀儡与狙击兵夹击</sub>
+<sub>点击动图下载完整轻量版。00:07 第一波近战　·　00:26 利用掩体周旋　·　00:41 选择强化　·　00:47 机械傀儡与狙击兵夹击</sub>
 
-## 试玩
+## 录像中的操作
 
-下载并完整解压 ZIP，运行 `RobotArena.exe`，无需安装 Unity。WASD 移动，Shift 奔跑，鼠标转动视角，连续点击左键接续攻击，Esc 暂停。设置菜单支持改键与音量调整。
+WASD 移动，Shift 奔跑，鼠标转动视角，连续点击左键接续攻击，Esc 暂停。设置菜单支持改键与音量调整。
 
 ## 从一次命中读懂战斗系统
 
@@ -54,4 +54,4 @@ Unity 第三人称 Roguelite 动作游戏。每波开战前，从三张随机强
 
 本仓库展示 v1.1.0 的核心源码、实机录像及实验数据。完整工程使用 Unity 2022.3.62f3c1、URP 14、Addressables、Input System、Cinemachine、NavMesh、UGUI 和 More Mountains Feel。伤害数字脚本扩展了 Feel 的 `MMFloatingText`。
 
-公开源码不包含场景、预制体、第三方素材、插件源码或自动生成的输入类，不能单独在 Unity 中运行。请从 [Releases](https://github.com/Patrick-Star-Von/RobotArena-Showcase/releases/tag/v1.1.0) 下载 Windows 试玩版。第三方素材及插件的权利归各自权利人所有。
+公开源码不包含场景、预制体、第三方素材、插件源码或自动生成的输入类，不能单独在 Unity 中运行。请从 [Releases](https://github.com/Patrick-Star-Von/RobotArena-Showcase/releases/tag/v1.1.0) 下载 1080p 实机录像。第三方素材及插件的权利归各自权利人所有。

@@ -1,6 +1,6 @@
 # RobotArena 性能实验
 
-[返回项目首页](../README.md) · [Windows 试玩版](https://github.com/Patrick-Star-Von/RobotArena-Showcase/releases/tag/v1.1.0)
+[返回项目首页](../README.md) · [1080p 实机录像](https://github.com/Patrick-Star-Von/RobotArena-Showcase/releases/tag/v1.1.0)
 
 正式战斗每波有 3、6、5 只敌人。下方的 20 只敌人和每秒 100 发子弹是独立压力测试。除标明编辑器验证的项目外，主要对照实验使用 Windows x64 Development Build。具体分辨率、计时范围及样本数见各篇报告。
 
