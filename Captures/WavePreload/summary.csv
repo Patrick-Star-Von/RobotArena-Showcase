@@ -1,0 +1,5 @@
+workload,policy,runs,entryMedianMs,entryMinMs,entryMaxMs,entryFramePeakMedianMs,entryFrameWorstMs,entryWarmCount,entryWarmPeakMedianMs,entryWarmTotalMedianMs,activeWorstMs,activeOver25,prepareWorstMs,switches,switchPeakMedianMs,switchWorstMs,switchOver25,switchOver33,extraFrames,minLeadMs,spawnPeakMedianMs,spawnWorstMs,missesPerRun,postPanelWorstMs,postPanelOver25,postPanelOver33
+actual,all,4,357.18245,341.0661,370.1512,130.834945,139.978901,7.0,1.81455,1.81455,16.8772,0,,8,16.72915,16.946999,0,0,0,4542.0722,2.4659,3.8342,3.0,19.927699,0,0
+actual,ahead,4,285.97685,280.9597,298.8672,129.069198,142.773807,3.0,1.3025,1.9015,17.654199,0,16.683601,8,16.6916,16.944099,0,0,0,4116.5765,2.1691,2.9951,3.0,17.654199,0,0
+stress,all,4,352.3356,345.1238,367.7336,130.838349,145.270601,30.0,6.08285,6.08285,16.9087,0,,8,16.6724,16.9132,0,0,0,4604.4179,2.156,4.888,15.0,17.3606,0,0
+stress,ahead,4,579.26365,573.9887,581.4934,137.647249,141.573206,20.0,1.26105,8.87275,16.8957,0,16.7909,8,16.66855,16.8804,0,0,0,4081.4524,2.8513,6.8435,15.0,18.671099,0,0

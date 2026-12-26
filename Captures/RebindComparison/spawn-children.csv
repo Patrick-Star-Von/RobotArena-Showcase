@@ -1,0 +1,154 @@
+enemy,run,parent,marker,calls,total_ms
+golem,T1_off,"EnemyPoolBenchmark.SpawnBatch","Transform.SetParent",20,0.405700
+golem,T1_off,"EnemyPoolBenchmark.SpawnBatch","GameObject.Activate",20,1.690000
+golem,T1_off,"EnemyPoolBenchmark.SpawnBatch","UnityEngine.UI.dll!UnityEngine.UI::Graphic.OnRectTransformDimensionsChange() [Invoke]",40,0.040400
+golem,T1_off,"EnemyPoolBenchmark.SpawnBatch","UnityEngine.UI.dll!UnityEngine.UI::Image.OnCanvasHierarchyChanged() [Invoke]",80,0.162200
+golem,T1_off,"EnemyPoolBenchmark.SpawnBatch","RebindComparison.AnimatorReset",20,0.204600
+golem,T1_off,"EnemyPoolBenchmark.SpawnBatch","SynchronizeSimulationToAgentTransforms",20,0.004000
+golem,T1_off,"RebindComparison.AnimatorReset","AnimatorControllerPlayable.PrepareFrame",20,0.011800
+golem,T1_off,"RebindComparison.AnimatorReset","Animators.Update",20,0.146700
+golem,T1_on,"EnemyPoolBenchmark.SpawnBatch","Transform.SetParent",20,0.952800
+golem,T1_on,"EnemyPoolBenchmark.SpawnBatch","GameObject.Activate",20,4.254800
+golem,T1_on,"EnemyPoolBenchmark.SpawnBatch","UnityEngine.UI.dll!UnityEngine.UI::Graphic.OnRectTransformDimensionsChange() [Invoke]",40,0.100800
+golem,T1_on,"EnemyPoolBenchmark.SpawnBatch","UnityEngine.UI.dll!UnityEngine.UI::Image.OnCanvasHierarchyChanged() [Invoke]",80,0.405400
+golem,T1_on,"EnemyPoolBenchmark.SpawnBatch","RebindComparison.AnimatorReset",20,2.541400
+golem,T1_on,"EnemyPoolBenchmark.SpawnBatch","SynchronizeSimulationToAgentTransforms",20,0.008500
+golem,T1_on,"RebindComparison.AnimatorReset","Animator.Rebind",20,2.019200
+golem,T1_on,"RebindComparison.AnimatorReset","AnimatorControllerPlayable.PrepareFrame",20,0.030300
+golem,T1_on,"RebindComparison.AnimatorReset","Animators.Update",20,0.363100
+golem,T2_off,"EnemyPoolBenchmark.SpawnBatch","Transform.SetParent",20,1.356000
+golem,T2_off,"EnemyPoolBenchmark.SpawnBatch","GameObject.Activate",20,5.368200
+golem,T2_off,"EnemyPoolBenchmark.SpawnBatch","UnityEngine.UI.dll!UnityEngine.UI::Graphic.OnRectTransformDimensionsChange() [Invoke]",40,0.119500
+golem,T2_off,"EnemyPoolBenchmark.SpawnBatch","UnityEngine.UI.dll!UnityEngine.UI::Image.OnCanvasHierarchyChanged() [Invoke]",80,0.544900
+golem,T2_off,"EnemyPoolBenchmark.SpawnBatch","RebindComparison.AnimatorReset",20,0.683100
+golem,T2_off,"EnemyPoolBenchmark.SpawnBatch","SynchronizeSimulationToAgentTransforms",20,0.013500
+golem,T2_off,"RebindComparison.AnimatorReset","AnimatorControllerPlayable.PrepareFrame",20,0.045400
+golem,T2_off,"RebindComparison.AnimatorReset","Animators.Update",20,0.487800
+golem,T2_on,"EnemyPoolBenchmark.SpawnBatch","Transform.SetParent",20,0.974400
+golem,T2_on,"EnemyPoolBenchmark.SpawnBatch","GameObject.Activate",20,4.388500
+golem,T2_on,"EnemyPoolBenchmark.SpawnBatch","UnityEngine.UI.dll!UnityEngine.UI::Graphic.OnRectTransformDimensionsChange() [Invoke]",40,0.106500
+golem,T2_on,"EnemyPoolBenchmark.SpawnBatch","UnityEngine.UI.dll!UnityEngine.UI::Image.OnCanvasHierarchyChanged() [Invoke]",80,0.421700
+golem,T2_on,"EnemyPoolBenchmark.SpawnBatch","RebindComparison.AnimatorReset",20,2.602900
+golem,T2_on,"EnemyPoolBenchmark.SpawnBatch","SynchronizeSimulationToAgentTransforms",20,0.008400
+golem,T2_on,"RebindComparison.AnimatorReset","Animator.Rebind",20,2.023500
+golem,T2_on,"RebindComparison.AnimatorReset","AnimatorControllerPlayable.PrepareFrame",20,0.029300
+golem,T2_on,"RebindComparison.AnimatorReset","Animators.Update",20,0.420600
+golem,T3_off,"EnemyPoolBenchmark.SpawnBatch","Transform.SetParent",20,1.451600
+golem,T3_off,"EnemyPoolBenchmark.SpawnBatch","GameObject.Activate",20,6.876200
+golem,T3_off,"EnemyPoolBenchmark.SpawnBatch","UnityEngine.UI.dll!UnityEngine.UI::Graphic.OnRectTransformDimensionsChange() [Invoke]",40,0.156500
+golem,T3_off,"EnemyPoolBenchmark.SpawnBatch","UnityEngine.UI.dll!UnityEngine.UI::Image.OnCanvasHierarchyChanged() [Invoke]",80,0.620500
+golem,T3_off,"EnemyPoolBenchmark.SpawnBatch","RebindComparison.AnimatorReset",20,0.836400
+golem,T3_off,"EnemyPoolBenchmark.SpawnBatch","SynchronizeSimulationToAgentTransforms",20,0.013000
+golem,T3_off,"RebindComparison.AnimatorReset","AnimatorControllerPlayable.PrepareFrame",20,0.055500
+golem,T3_off,"RebindComparison.AnimatorReset","Animators.Update",20,0.598100
+golem,T3_on,"EnemyPoolBenchmark.SpawnBatch","Transform.SetParent",20,0.919700
+golem,T3_on,"EnemyPoolBenchmark.SpawnBatch","GameObject.Activate",20,3.686500
+golem,T3_on,"EnemyPoolBenchmark.SpawnBatch","UnityEngine.UI.dll!UnityEngine.UI::Graphic.OnRectTransformDimensionsChange() [Invoke]",40,0.086900
+golem,T3_on,"EnemyPoolBenchmark.SpawnBatch","UnityEngine.UI.dll!UnityEngine.UI::Image.OnCanvasHierarchyChanged() [Invoke]",80,0.373400
+golem,T3_on,"EnemyPoolBenchmark.SpawnBatch","RebindComparison.AnimatorReset",20,2.274700
+golem,T3_on,"EnemyPoolBenchmark.SpawnBatch","SynchronizeSimulationToAgentTransforms",20,0.006000
+golem,T3_on,"RebindComparison.AnimatorReset","Animator.Rebind",20,1.817500
+golem,T3_on,"RebindComparison.AnimatorReset","AnimatorControllerPlayable.PrepareFrame",20,0.024100
+golem,T3_on,"RebindComparison.AnimatorReset","Animators.Update",20,0.321300
+robot,T1_off,"EnemyPoolBenchmark.SpawnBatch","Transform.SetParent",20,0.770300
+robot,T1_off,"EnemyPoolBenchmark.SpawnBatch","GameObject.Activate",20,3.238400
+robot,T1_off,"EnemyPoolBenchmark.SpawnBatch","UnityEngine.UI.dll!UnityEngine.UI::Graphic.OnRectTransformDimensionsChange() [Invoke]",40,0.079800
+robot,T1_off,"EnemyPoolBenchmark.SpawnBatch","UnityEngine.UI.dll!UnityEngine.UI::Image.OnCanvasHierarchyChanged() [Invoke]",80,0.332300
+robot,T1_off,"EnemyPoolBenchmark.SpawnBatch","RebindComparison.AnimatorReset",20,0.407900
+robot,T1_off,"EnemyPoolBenchmark.SpawnBatch","SynchronizeSimulationToAgentTransforms",20,0.006300
+robot,T1_off,"RebindComparison.AnimatorReset","AnimatorControllerPlayable.PrepareFrame",20,0.029400
+robot,T1_off,"RebindComparison.AnimatorReset","Animators.Update",20,0.289900
+robot,T1_on,"EnemyPoolBenchmark.SpawnBatch","Transform.SetParent",20,0.846400
+robot,T1_on,"EnemyPoolBenchmark.SpawnBatch","GameObject.Activate",20,3.690500
+robot,T1_on,"EnemyPoolBenchmark.SpawnBatch","UnityEngine.UI.dll!UnityEngine.UI::Graphic.OnRectTransformDimensionsChange() [Invoke]",40,0.096600
+robot,T1_on,"EnemyPoolBenchmark.SpawnBatch","UnityEngine.UI.dll!UnityEngine.UI::Image.OnCanvasHierarchyChanged() [Invoke]",80,0.394300
+robot,T1_on,"EnemyPoolBenchmark.SpawnBatch","RebindComparison.AnimatorReset",20,2.465000
+robot,T1_on,"EnemyPoolBenchmark.SpawnBatch","SynchronizeSimulationToAgentTransforms",20,0.011800
+robot,T1_on,"RebindComparison.AnimatorReset","Animator.Rebind",20,1.932300
+robot,T1_on,"RebindComparison.AnimatorReset","AnimatorControllerPlayable.PrepareFrame",20,0.035800
+robot,T1_on,"RebindComparison.AnimatorReset","Animators.Update",20,0.370600
+robot,T2_off,"EnemyPoolBenchmark.SpawnBatch","Transform.SetParent",20,1.145800
+robot,T2_off,"EnemyPoolBenchmark.SpawnBatch","GameObject.Activate",20,5.326400
+robot,T2_off,"EnemyPoolBenchmark.SpawnBatch","UnityEngine.UI.dll!UnityEngine.UI::Graphic.OnRectTransformDimensionsChange() [Invoke]",40,0.138400
+robot,T2_off,"EnemyPoolBenchmark.SpawnBatch","UnityEngine.UI.dll!UnityEngine.UI::Image.OnCanvasHierarchyChanged() [Invoke]",80,0.552400
+robot,T2_off,"EnemyPoolBenchmark.SpawnBatch","RebindComparison.AnimatorReset",20,0.675600
+robot,T2_off,"EnemyPoolBenchmark.SpawnBatch","SynchronizeSimulationToAgentTransforms",20,0.010000
+robot,T2_off,"RebindComparison.AnimatorReset","AnimatorControllerPlayable.PrepareFrame",20,0.042200
+robot,T2_off,"RebindComparison.AnimatorReset","Animators.Update",20,0.480200
+robot,T2_on,"EnemyPoolBenchmark.SpawnBatch","Transform.SetParent",20,0.950000
+robot,T2_on,"EnemyPoolBenchmark.SpawnBatch","GameObject.Activate",20,3.921900
+robot,T2_on,"EnemyPoolBenchmark.SpawnBatch","UnityEngine.UI.dll!UnityEngine.UI::Graphic.OnRectTransformDimensionsChange() [Invoke]",40,0.100400
+robot,T2_on,"EnemyPoolBenchmark.SpawnBatch","UnityEngine.UI.dll!UnityEngine.UI::Image.OnCanvasHierarchyChanged() [Invoke]",80,0.432200
+robot,T2_on,"EnemyPoolBenchmark.SpawnBatch","RebindComparison.AnimatorReset",20,2.332300
+robot,T2_on,"EnemyPoolBenchmark.SpawnBatch","SynchronizeSimulationToAgentTransforms",20,0.008000
+robot,T2_on,"RebindComparison.AnimatorReset","Animator.Rebind",20,1.859100
+robot,T2_on,"RebindComparison.AnimatorReset","AnimatorControllerPlayable.PrepareFrame",20,0.027300
+robot,T2_on,"RebindComparison.AnimatorReset","Animators.Update",20,0.331200
+robot,T3_off,"EnemyPoolBenchmark.SpawnBatch","Transform.SetParent",20,1.090200
+robot,T3_off,"EnemyPoolBenchmark.SpawnBatch","GameObject.Activate",20,4.857200
+robot,T3_off,"EnemyPoolBenchmark.SpawnBatch","UnityEngine.UI.dll!UnityEngine.UI::Graphic.OnRectTransformDimensionsChange() [Invoke]",40,0.127300
+robot,T3_off,"EnemyPoolBenchmark.SpawnBatch","UnityEngine.UI.dll!UnityEngine.UI::Image.OnCanvasHierarchyChanged() [Invoke]",80,0.511700
+robot,T3_off,"EnemyPoolBenchmark.SpawnBatch","RebindComparison.AnimatorReset",20,0.774600
+robot,T3_off,"EnemyPoolBenchmark.SpawnBatch","SynchronizeSimulationToAgentTransforms",20,0.010000
+robot,T3_off,"RebindComparison.AnimatorReset","AnimatorControllerPlayable.PrepareFrame",20,0.040000
+robot,T3_off,"RebindComparison.AnimatorReset","Animators.Update",20,0.486000
+robot,T3_on,"EnemyPoolBenchmark.SpawnBatch","Transform.SetParent",20,0.834300
+robot,T3_on,"EnemyPoolBenchmark.SpawnBatch","GameObject.Activate",20,3.706500
+robot,T3_on,"EnemyPoolBenchmark.SpawnBatch","UnityEngine.UI.dll!UnityEngine.UI::Graphic.OnRectTransformDimensionsChange() [Invoke]",40,0.084500
+robot,T3_on,"EnemyPoolBenchmark.SpawnBatch","UnityEngine.UI.dll!UnityEngine.UI::Image.OnCanvasHierarchyChanged() [Invoke]",80,0.365800
+robot,T3_on,"EnemyPoolBenchmark.SpawnBatch","RebindComparison.AnimatorReset",20,2.351900
+robot,T3_on,"EnemyPoolBenchmark.SpawnBatch","SynchronizeSimulationToAgentTransforms",20,0.008100
+robot,T3_on,"RebindComparison.AnimatorReset","Animator.Rebind",20,1.840000
+robot,T3_on,"RebindComparison.AnimatorReset","AnimatorControllerPlayable.PrepareFrame",20,0.027900
+robot,T3_on,"RebindComparison.AnimatorReset","Animators.Update",20,0.366300
+sniper,T1_off,"EnemyPoolBenchmark.SpawnBatch","Transform.SetParent",20,0.808200
+sniper,T1_off,"EnemyPoolBenchmark.SpawnBatch","GameObject.Activate",20,3.789100
+sniper,T1_off,"EnemyPoolBenchmark.SpawnBatch","UnityEngine.UI.dll!UnityEngine.UI::Graphic.OnRectTransformDimensionsChange() [Invoke]",40,0.075000
+sniper,T1_off,"EnemyPoolBenchmark.SpawnBatch","UnityEngine.UI.dll!UnityEngine.UI::Image.OnCanvasHierarchyChanged() [Invoke]",80,0.325100
+sniper,T1_off,"EnemyPoolBenchmark.SpawnBatch","RebindComparison.AnimatorReset",20,1.269700
+sniper,T1_off,"EnemyPoolBenchmark.SpawnBatch","SynchronizeSimulationToAgentTransforms",20,0.005600
+sniper,T1_off,"RebindComparison.AnimatorReset","AnimatorControllerPlayable.PrepareFrame",20,0.022800
+sniper,T1_off,"RebindComparison.AnimatorReset","Animators.Update",20,1.152500
+sniper,T1_on,"EnemyPoolBenchmark.SpawnBatch","Transform.SetParent",20,0.539200
+sniper,T1_on,"EnemyPoolBenchmark.SpawnBatch","GameObject.Activate",20,2.356400
+sniper,T1_on,"EnemyPoolBenchmark.SpawnBatch","UnityEngine.UI.dll!UnityEngine.UI::Graphic.OnRectTransformDimensionsChange() [Invoke]",40,0.047300
+sniper,T1_on,"EnemyPoolBenchmark.SpawnBatch","UnityEngine.UI.dll!UnityEngine.UI::Image.OnCanvasHierarchyChanged() [Invoke]",80,0.205900
+sniper,T1_on,"EnemyPoolBenchmark.SpawnBatch","RebindComparison.AnimatorReset",20,2.130500
+sniper,T1_on,"EnemyPoolBenchmark.SpawnBatch","SynchronizeSimulationToAgentTransforms",20,0.004000
+sniper,T1_on,"RebindComparison.AnimatorReset","Animator.Rebind",20,1.344100
+sniper,T1_on,"RebindComparison.AnimatorReset","AnimatorControllerPlayable.PrepareFrame",20,0.012600
+sniper,T1_on,"RebindComparison.AnimatorReset","Animators.Update",20,0.710100
+sniper,T2_off,"EnemyPoolBenchmark.SpawnBatch","Transform.SetParent",20,1.072800
+sniper,T2_off,"EnemyPoolBenchmark.SpawnBatch","GameObject.Activate",20,4.595700
+sniper,T2_off,"EnemyPoolBenchmark.SpawnBatch","UnityEngine.UI.dll!UnityEngine.UI::Graphic.OnRectTransformDimensionsChange() [Invoke]",40,0.089600
+sniper,T2_off,"EnemyPoolBenchmark.SpawnBatch","UnityEngine.UI.dll!UnityEngine.UI::Image.OnCanvasHierarchyChanged() [Invoke]",80,0.384400
+sniper,T2_off,"EnemyPoolBenchmark.SpawnBatch","RebindComparison.AnimatorReset",20,1.447900
+sniper,T2_off,"EnemyPoolBenchmark.SpawnBatch","SynchronizeSimulationToAgentTransforms",20,0.007400
+sniper,T2_off,"RebindComparison.AnimatorReset","AnimatorControllerPlayable.PrepareFrame",20,0.033000
+sniper,T2_off,"RebindComparison.AnimatorReset","Animators.Update",20,1.298400
+sniper,T2_on,"EnemyPoolBenchmark.SpawnBatch","Transform.SetParent",20,0.514000
+sniper,T2_on,"EnemyPoolBenchmark.SpawnBatch","GameObject.Activate",20,2.259900
+sniper,T2_on,"EnemyPoolBenchmark.SpawnBatch","UnityEngine.UI.dll!UnityEngine.UI::Graphic.OnRectTransformDimensionsChange() [Invoke]",40,0.044800
+sniper,T2_on,"EnemyPoolBenchmark.SpawnBatch","UnityEngine.UI.dll!UnityEngine.UI::Image.OnCanvasHierarchyChanged() [Invoke]",80,0.187800
+sniper,T2_on,"EnemyPoolBenchmark.SpawnBatch","RebindComparison.AnimatorReset",20,2.080000
+sniper,T2_on,"EnemyPoolBenchmark.SpawnBatch","SynchronizeSimulationToAgentTransforms",20,0.004700
+sniper,T2_on,"RebindComparison.AnimatorReset","Animator.Rebind",20,1.292400
+sniper,T2_on,"RebindComparison.AnimatorReset","AnimatorControllerPlayable.PrepareFrame",20,0.012500
+sniper,T2_on,"RebindComparison.AnimatorReset","Animators.Update",20,0.714200
+sniper,T3_off,"EnemyPoolBenchmark.SpawnBatch","Transform.SetParent",20,1.098600
+sniper,T3_off,"EnemyPoolBenchmark.SpawnBatch","GameObject.Activate",20,4.997300
+sniper,T3_off,"EnemyPoolBenchmark.SpawnBatch","UnityEngine.UI.dll!UnityEngine.UI::Graphic.OnRectTransformDimensionsChange() [Invoke]",40,0.098100
+sniper,T3_off,"EnemyPoolBenchmark.SpawnBatch","UnityEngine.UI.dll!UnityEngine.UI::Image.OnCanvasHierarchyChanged() [Invoke]",80,0.412400
+sniper,T3_off,"EnemyPoolBenchmark.SpawnBatch","RebindComparison.AnimatorReset",20,1.636800
+sniper,T3_off,"EnemyPoolBenchmark.SpawnBatch","SynchronizeSimulationToAgentTransforms",20,0.007500
+sniper,T3_off,"RebindComparison.AnimatorReset","AnimatorControllerPlayable.PrepareFrame",20,0.046000
+sniper,T3_off,"RebindComparison.AnimatorReset","Animators.Update",20,1.473600
+sniper,T3_on,"EnemyPoolBenchmark.SpawnBatch","Transform.SetParent",20,0.985600
+sniper,T3_on,"EnemyPoolBenchmark.SpawnBatch","GameObject.Activate",20,3.827300
+sniper,T3_on,"EnemyPoolBenchmark.SpawnBatch","UnityEngine.UI.dll!UnityEngine.UI::Graphic.OnRectTransformDimensionsChange() [Invoke]",40,0.074500
+sniper,T3_on,"EnemyPoolBenchmark.SpawnBatch","UnityEngine.UI.dll!UnityEngine.UI::Image.OnCanvasHierarchyChanged() [Invoke]",80,0.328900
+sniper,T3_on,"EnemyPoolBenchmark.SpawnBatch","RebindComparison.AnimatorReset",20,3.309000
+sniper,T3_on,"EnemyPoolBenchmark.SpawnBatch","SynchronizeSimulationToAgentTransforms",20,0.007600
+sniper,T3_on,"RebindComparison.AnimatorReset","Animator.Rebind",20,2.051400
+sniper,T3_on,"RebindComparison.AnimatorReset","AnimatorControllerPlayable.PrepareFrame",20,0.023800
+sniper,T3_on,"RebindComparison.AnimatorReset","Animators.Update",20,1.134100

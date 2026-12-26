@@ -1,0 +1,12 @@
+resolution=1920x1080; cap=4; expected=3,6,5; Play Mode
+wave=1 frame=20763
+cleared wave=1 alive=0 pending=3
+wave=2 frame=20996
+pause after 4 frame=20996
+resume frame=21012
+cleared wave=2 alive=0 pending=6
+wave=3 frame=21241
+cleared wave=3 alive=0 pending=5
+status=PASS
+total=3,6,5; peak_delta=4; pause_frames=16; pause_done=True
+victory=True; defeat=False; alive=0; pending=0; result_panel=True

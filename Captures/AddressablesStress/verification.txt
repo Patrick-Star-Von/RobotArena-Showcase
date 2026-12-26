@@ -1,0 +1,144 @@
+D1 1920x1080 Direct3D11 NVIDIA GeForce RTX 4070 13th Gen Intel(R) Core(TM) i5-13490F 2022.3.62f3c1 editor=False
+D1 variant=D handles=0 newBundles=0 ready=107.7689
+D1 wave=0 cap=20 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+D1 wave=1 cap=20 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+D1 wave=1 cap=4 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+D1 wave=2 cap=4 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+D1 wave=2 cap=20 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+D1 wave=3 cap=20 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+D1 wave=3 cap=4 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+D1 wave=4 cap=4 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+D1 wave=4 cap=20 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+D1 wave=5 cap=20 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+D1 wave=5 cap=4 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+D1 wave=6 cap=4 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+D1 wave=6 cap=20 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+D1 PASS D measured=240 warmup=20 leakedBundles=0 handles=0
+A1 1920x1080 Direct3D11 NVIDIA GeForce RTX 4070 13th Gen Intel(R) Core(TM) i5-13490F 2022.3.62f3c1 editor=False
+A1 variant=A handles=3 newBundles=4 ready=374.3841
+A1 wave=0 cap=20 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+A1 wave=1 cap=20 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+A1 wave=1 cap=4 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+A1 wave=2 cap=4 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+A1 wave=2 cap=20 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+A1 wave=3 cap=20 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+A1 wave=3 cap=4 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+A1 wave=4 cap=4 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+A1 wave=4 cap=20 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+A1 wave=5 cap=20 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+A1 wave=5 cap=4 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+A1 wave=6 cap=4 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+A1 wave=6 cap=20 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+A1 PASS A measured=240 warmup=20 leakedBundles=0 handles=0
+B1 1920x1080 Direct3D11 NVIDIA GeForce RTX 4070 13th Gen Intel(R) Core(TM) i5-13490F 2022.3.62f3c1 editor=False
+B1 variant=B handles=3 newBundles=5 ready=345.218400000001
+B1 wave=0 cap=20 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+B1 wave=1 cap=20 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+B1 wave=1 cap=4 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+B1 wave=2 cap=4 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+B1 wave=2 cap=20 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+B1 wave=3 cap=20 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+B1 wave=3 cap=4 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+B1 wave=4 cap=4 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+B1 wave=4 cap=20 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+B1 wave=5 cap=20 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+B1 wave=5 cap=4 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+B1 wave=6 cap=4 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+B1 wave=6 cap=20 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+B1 PASS B measured=240 warmup=20 leakedBundles=0 handles=0
+A2 1920x1080 Direct3D11 NVIDIA GeForce RTX 4070 13th Gen Intel(R) Core(TM) i5-13490F 2022.3.62f3c1 editor=False
+A2 variant=A handles=3 newBundles=4 ready=377.1695
+A2 wave=0 cap=20 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+A2 wave=1 cap=20 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+A2 wave=1 cap=4 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+A2 wave=2 cap=4 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+A2 wave=2 cap=20 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+A2 wave=3 cap=20 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+A2 wave=3 cap=4 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+A2 wave=4 cap=4 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+A2 wave=4 cap=20 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+A2 wave=5 cap=20 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+A2 wave=5 cap=4 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+A2 wave=6 cap=4 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+A2 wave=6 cap=20 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+A2 PASS A measured=240 warmup=20 leakedBundles=0 handles=0
+B2 1920x1080 Direct3D11 NVIDIA GeForce RTX 4070 13th Gen Intel(R) Core(TM) i5-13490F 2022.3.62f3c1 editor=False
+B2 variant=B handles=3 newBundles=5 ready=346.6038
+B2 wave=0 cap=20 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+B2 wave=1 cap=20 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+B2 wave=1 cap=4 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+B2 wave=2 cap=4 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+B2 wave=2 cap=20 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+B2 wave=3 cap=20 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+B2 wave=3 cap=4 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+B2 wave=4 cap=4 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+B2 wave=4 cap=20 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+B2 wave=5 cap=20 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+B2 wave=5 cap=4 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+B2 wave=6 cap=4 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+B2 wave=6 cap=20 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+B2 PASS B measured=240 warmup=20 leakedBundles=0 handles=0
+D2 1920x1080 Direct3D11 NVIDIA GeForce RTX 4070 13th Gen Intel(R) Core(TM) i5-13490F 2022.3.62f3c1 editor=False
+D2 variant=D handles=0 newBundles=0 ready=122.001700000001
+D2 wave=0 cap=20 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+D2 wave=1 cap=20 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+D2 wave=1 cap=4 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+D2 wave=2 cap=4 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+D2 wave=2 cap=20 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+D2 wave=3 cap=20 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+D2 wave=3 cap=4 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+D2 wave=4 cap=4 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+D2 wave=4 cap=20 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+D2 wave=5 cap=20 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+D2 wave=5 cap=4 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+D2 wave=6 cap=4 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+D2 wave=6 cap=20 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+D2 PASS D measured=240 warmup=20 leakedBundles=0 handles=0
+B3 1920x1080 Direct3D11 NVIDIA GeForce RTX 4070 13th Gen Intel(R) Core(TM) i5-13490F 2022.3.62f3c1 editor=False
+B3 variant=B handles=3 newBundles=5 ready=350.0628
+B3 wave=0 cap=20 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+B3 wave=1 cap=20 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+B3 wave=1 cap=4 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+B3 wave=2 cap=4 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+B3 wave=2 cap=20 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+B3 wave=3 cap=20 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+B3 wave=3 cap=4 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+B3 wave=4 cap=4 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+B3 wave=4 cap=20 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+B3 wave=5 cap=20 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+B3 wave=5 cap=4 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+B3 wave=6 cap=4 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+B3 wave=6 cap=20 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+B3 PASS B measured=240 warmup=20 leakedBundles=0 handles=0
+D3 1920x1080 Direct3D11 NVIDIA GeForce RTX 4070 13th Gen Intel(R) Core(TM) i5-13490F 2022.3.62f3c1 editor=False
+D3 variant=D handles=0 newBundles=0 ready=105.345
+D3 wave=0 cap=20 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+D3 wave=1 cap=20 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+D3 wave=1 cap=4 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+D3 wave=2 cap=4 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+D3 wave=2 cap=20 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+D3 wave=3 cap=20 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+D3 wave=3 cap=4 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+D3 wave=4 cap=4 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+D3 wave=4 cap=20 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+D3 wave=5 cap=20 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+D3 wave=5 cap=4 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+D3 wave=6 cap=4 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+D3 wave=6 cap=20 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+D3 PASS D measured=240 warmup=20 leakedBundles=0 handles=0
+A3 1920x1080 Direct3D11 NVIDIA GeForce RTX 4070 13th Gen Intel(R) Core(TM) i5-13490F 2022.3.62f3c1 editor=False
+A3 variant=A handles=3 newBundles=4 ready=378.874699999999
+A3 wave=0 cap=20 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+A3 wave=1 cap=20 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+A3 wave=1 cap=4 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+A3 wave=2 cap=4 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+A3 wave=2 cap=20 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+A3 wave=3 cap=20 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+A3 wave=3 cap=4 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+A3 wave=4 cap=4 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+A3 wave=4 cap=20 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+A3 wave=5 cap=20 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+A3 wave=5 cap=4 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+A3 wave=6 cap=4 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+A3 wave=6 cap=20 robots=10 golems=5 snipers=5 healthyOnNavMesh=20 samePoolAfterDeath=20
+A3 PASS A measured=240 warmup=20 leakedBundles=0 handles=0

@@ -1,0 +1,203 @@
+IBUILD PASS B bundles=5 direct=0
+RobotArena.exe SHA256 fa01ccdbaa5f74c777609235b99ba8988285b2bf0754445e85bba268b2e61eb7
+RobotArena_Data\Managed\Assembly-CSharp.dll SHA256 19aea67f7e70770480b9d07ec61b82b635089ba6c1d3d1f5fea2a8617e9badf7
+
+Process P1
+1920x1080 Direct3D11 NVIDIA GeForce RTX 4070 13th Gen Intel(R) Core(TM) i5-13490F 2022.3.62f3c1 editor=False defaultMS=2
+Hook UnityEngine.PlayerLoop.EarlyUpdate+UpdateAsyncInstantiate
+block=0 order=1 mode=A effectiveBudgetMs=2 frames=1 elapsedMs=6.51280 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=0 order=2 mode=B effectiveBudgetMs=2 frames=20 elapsedMs=317.85770 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=0 order=3 mode=D effectiveBudgetMs=2 frames=2 elapsedMs=18.55770 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=0 order=4 mode=C effectiveBudgetMs=2 frames=2 elapsedMs=18.38910 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=1 order=1 mode=B effectiveBudgetMs=2 frames=20 elapsedMs=317.58550 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=1 order=2 mode=C effectiveBudgetMs=2 frames=2 elapsedMs=18.97120 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=1 order=3 mode=A effectiveBudgetMs=2 frames=1 elapsedMs=5.61910 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=1 order=4 mode=D effectiveBudgetMs=2 frames=2 elapsedMs=18.84790 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=2 order=1 mode=C effectiveBudgetMs=2 frames=2 elapsedMs=18.90080 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=2 order=2 mode=D effectiveBudgetMs=2 frames=2 elapsedMs=18.41630 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=2 order=3 mode=B effectiveBudgetMs=2 frames=20 elapsedMs=317.34850 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=2 order=4 mode=A effectiveBudgetMs=2 frames=1 elapsedMs=5.85900 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=3 order=1 mode=D effectiveBudgetMs=2 frames=2 elapsedMs=17.22260 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=3 order=2 mode=A effectiveBudgetMs=2 frames=1 elapsedMs=6.97920 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=3 order=3 mode=C effectiveBudgetMs=2 frames=2 elapsedMs=18.51720 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=3 order=4 mode=B effectiveBudgetMs=2 frames=20 elapsedMs=317.21480 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=4 order=1 mode=A effectiveBudgetMs=2 frames=1 elapsedMs=5.31780 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=4 order=2 mode=B effectiveBudgetMs=2 frames=20 elapsedMs=316.70370 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=4 order=3 mode=D effectiveBudgetMs=2 frames=2 elapsedMs=17.78440 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=4 order=4 mode=C effectiveBudgetMs=2 frames=2 elapsedMs=20.17170 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+PASS process=1 cases=20 instances=400 leftover=0 restored=2
+
+Process P2
+1920x1080 Direct3D11 NVIDIA GeForce RTX 4070 13th Gen Intel(R) Core(TM) i5-13490F 2022.3.62f3c1 editor=False defaultMS=2
+Hook UnityEngine.PlayerLoop.EarlyUpdate+UpdateAsyncInstantiate
+block=0 order=1 mode=B effectiveBudgetMs=2 frames=20 elapsedMs=317.72150 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=0 order=2 mode=C effectiveBudgetMs=2 frames=2 elapsedMs=18.09140 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=0 order=3 mode=A effectiveBudgetMs=2 frames=1 elapsedMs=4.55850 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=0 order=4 mode=D effectiveBudgetMs=2 frames=2 elapsedMs=17.57950 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=1 order=1 mode=C effectiveBudgetMs=2 frames=2 elapsedMs=17.20920 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=1 order=2 mode=D effectiveBudgetMs=2 frames=2 elapsedMs=18.75640 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=1 order=3 mode=B effectiveBudgetMs=2 frames=20 elapsedMs=316.40250 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=1 order=4 mode=A effectiveBudgetMs=2 frames=1 elapsedMs=5.70560 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=2 order=1 mode=D effectiveBudgetMs=2 frames=2 elapsedMs=17.53280 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=2 order=2 mode=A effectiveBudgetMs=2 frames=1 elapsedMs=7.47440 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=2 order=3 mode=C effectiveBudgetMs=2 frames=2 elapsedMs=18.82130 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=2 order=4 mode=B effectiveBudgetMs=2 frames=20 elapsedMs=317.06020 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=3 order=1 mode=A effectiveBudgetMs=2 frames=1 elapsedMs=2.54890 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=3 order=2 mode=B effectiveBudgetMs=2 frames=20 elapsedMs=316.79770 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=3 order=3 mode=D effectiveBudgetMs=2 frames=2 elapsedMs=17.67550 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=3 order=4 mode=C effectiveBudgetMs=2 frames=2 elapsedMs=18.08690 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=4 order=1 mode=B effectiveBudgetMs=2 frames=20 elapsedMs=317.76690 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=4 order=2 mode=C effectiveBudgetMs=2 frames=2 elapsedMs=18.10990 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=4 order=3 mode=A effectiveBudgetMs=2 frames=1 elapsedMs=2.61520 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=4 order=4 mode=D effectiveBudgetMs=2 frames=2 elapsedMs=17.79860 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+PASS process=2 cases=20 instances=400 leftover=0 restored=2
+
+Process P3
+1920x1080 Direct3D11 NVIDIA GeForce RTX 4070 13th Gen Intel(R) Core(TM) i5-13490F 2022.3.62f3c1 editor=False defaultMS=2
+Hook UnityEngine.PlayerLoop.EarlyUpdate+UpdateAsyncInstantiate
+block=0 order=1 mode=C effectiveBudgetMs=2 frames=2 elapsedMs=18.23350 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=0 order=2 mode=D effectiveBudgetMs=2 frames=2 elapsedMs=19.43440 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=0 order=3 mode=B effectiveBudgetMs=2 frames=20 elapsedMs=317.67030 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=0 order=4 mode=A effectiveBudgetMs=2 frames=1 elapsedMs=8.74130 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=1 order=1 mode=D effectiveBudgetMs=2 frames=2 elapsedMs=18.44920 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=1 order=2 mode=A effectiveBudgetMs=2 frames=1 elapsedMs=6.17680 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=1 order=3 mode=C effectiveBudgetMs=2 frames=2 elapsedMs=18.10300 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=1 order=4 mode=B effectiveBudgetMs=2 frames=20 elapsedMs=317.25740 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=2 order=1 mode=A effectiveBudgetMs=2 frames=1 elapsedMs=5.86400 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=2 order=2 mode=B effectiveBudgetMs=2 frames=20 elapsedMs=316.43030 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=2 order=3 mode=D effectiveBudgetMs=2 frames=2 elapsedMs=17.34500 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=2 order=4 mode=C effectiveBudgetMs=2 frames=2 elapsedMs=18.99760 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=3 order=1 mode=B effectiveBudgetMs=2 frames=20 elapsedMs=317.39130 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=3 order=2 mode=C effectiveBudgetMs=2 frames=2 elapsedMs=18.94650 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=3 order=3 mode=A effectiveBudgetMs=2 frames=1 elapsedMs=6.74600 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=3 order=4 mode=D effectiveBudgetMs=2 frames=2 elapsedMs=17.04010 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=4 order=1 mode=C effectiveBudgetMs=2 frames=2 elapsedMs=19.79950 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=4 order=2 mode=D effectiveBudgetMs=2 frames=2 elapsedMs=19.69530 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=4 order=3 mode=B effectiveBudgetMs=2 frames=20 elapsedMs=317.13710 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=4 order=4 mode=A effectiveBudgetMs=2 frames=1 elapsedMs=2.38190 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+PASS process=3 cases=20 instances=400 leftover=0 restored=2
+
+Process P4
+1920x1080 Direct3D11 NVIDIA GeForce RTX 4070 13th Gen Intel(R) Core(TM) i5-13490F 2022.3.62f3c1 editor=False defaultMS=2
+Hook UnityEngine.PlayerLoop.EarlyUpdate+UpdateAsyncInstantiate
+block=0 order=1 mode=D effectiveBudgetMs=2 frames=2 elapsedMs=18.09450 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=0 order=2 mode=A effectiveBudgetMs=2 frames=1 elapsedMs=4.57370 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=0 order=3 mode=C effectiveBudgetMs=2 frames=2 elapsedMs=18.55010 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=0 order=4 mode=B effectiveBudgetMs=2 frames=20 elapsedMs=317.82300 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=1 order=1 mode=A effectiveBudgetMs=2 frames=1 elapsedMs=6.22480 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=1 order=2 mode=B effectiveBudgetMs=2 frames=20 elapsedMs=317.70460 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=1 order=3 mode=D effectiveBudgetMs=2 frames=2 elapsedMs=18.04180 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=1 order=4 mode=C effectiveBudgetMs=2 frames=2 elapsedMs=18.35850 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=2 order=1 mode=B effectiveBudgetMs=2 frames=20 elapsedMs=316.92760 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=2 order=2 mode=C effectiveBudgetMs=2 frames=2 elapsedMs=17.52090 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=2 order=3 mode=A effectiveBudgetMs=2 frames=1 elapsedMs=9.89220 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=2 order=4 mode=D effectiveBudgetMs=2 frames=2 elapsedMs=19.51950 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=3 order=1 mode=C effectiveBudgetMs=2 frames=2 elapsedMs=19.03310 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=3 order=2 mode=D effectiveBudgetMs=2 frames=2 elapsedMs=18.10070 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=3 order=3 mode=B effectiveBudgetMs=2 frames=20 elapsedMs=317.70160 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=3 order=4 mode=A effectiveBudgetMs=2 frames=1 elapsedMs=9.60610 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=4 order=1 mode=D effectiveBudgetMs=2 frames=2 elapsedMs=18.64430 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=4 order=2 mode=A effectiveBudgetMs=2 frames=1 elapsedMs=8.94360 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=4 order=3 mode=C effectiveBudgetMs=2 frames=2 elapsedMs=19.63880 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=4 order=4 mode=B effectiveBudgetMs=2 frames=20 elapsedMs=317.61050 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+PASS process=4 cases=20 instances=400 leftover=0 restored=2
+
+Process Q1
+1920x1080 Direct3D11 NVIDIA GeForce RTX 4070 13th Gen Intel(R) Core(TM) i5-13490F 2022.3.62f3c1 editor=False defaultMS=2
+Hook UnityEngine.PlayerLoop.EarlyUpdate+UpdateAsyncInstantiate
+block=0 order=1 mode=A effectiveBudgetMs=2 frames=1 elapsedMs=10.07570 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=0 order=2 mode=B effectiveBudgetMs=2 frames=20 elapsedMs=317.25330 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=0 order=3 mode=D effectiveBudgetMs=2 frames=2 elapsedMs=20.10570 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=0 order=4 mode=C effectiveBudgetMs=2 frames=2 elapsedMs=18.28350 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=1 order=1 mode=B effectiveBudgetMs=2 frames=20 elapsedMs=317.61010 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=1 order=2 mode=C effectiveBudgetMs=2 frames=2 elapsedMs=19.17460 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=1 order=3 mode=A effectiveBudgetMs=2 frames=1 elapsedMs=5.68720 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=1 order=4 mode=D effectiveBudgetMs=2 frames=2 elapsedMs=18.94580 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=2 order=1 mode=C effectiveBudgetMs=2 frames=2 elapsedMs=17.42620 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=2 order=2 mode=D effectiveBudgetMs=2 frames=2 elapsedMs=19.15200 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=2 order=3 mode=B effectiveBudgetMs=2 frames=20 elapsedMs=317.63100 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=2 order=4 mode=A effectiveBudgetMs=2 frames=1 elapsedMs=6.17800 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=3 order=1 mode=D effectiveBudgetMs=2 frames=2 elapsedMs=18.88400 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=3 order=2 mode=A effectiveBudgetMs=2 frames=1 elapsedMs=2.54930 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=3 order=3 mode=C effectiveBudgetMs=2 frames=2 elapsedMs=18.30290 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=3 order=4 mode=B effectiveBudgetMs=2 frames=20 elapsedMs=316.86950 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=4 order=1 mode=A effectiveBudgetMs=2 frames=1 elapsedMs=3.25410 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=4 order=2 mode=B effectiveBudgetMs=2 frames=20 elapsedMs=317.41080 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=4 order=3 mode=D effectiveBudgetMs=2 frames=2 elapsedMs=19.13700 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=4 order=4 mode=C effectiveBudgetMs=2 frames=2 elapsedMs=19.70280 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+PASS process=1 cases=20 instances=400 leftover=0 restored=2
+
+Process Q2
+1920x1080 Direct3D11 NVIDIA GeForce RTX 4070 13th Gen Intel(R) Core(TM) i5-13490F 2022.3.62f3c1 editor=False defaultMS=2
+Hook UnityEngine.PlayerLoop.EarlyUpdate+UpdateAsyncInstantiate
+block=0 order=1 mode=B effectiveBudgetMs=2 frames=20 elapsedMs=317.70820 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=0 order=2 mode=C effectiveBudgetMs=2 frames=2 elapsedMs=17.69500 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=0 order=3 mode=A effectiveBudgetMs=2 frames=1 elapsedMs=7.38770 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=0 order=4 mode=D effectiveBudgetMs=2 frames=2 elapsedMs=17.24200 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=1 order=1 mode=C effectiveBudgetMs=2 frames=2 elapsedMs=18.01410 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=1 order=2 mode=D effectiveBudgetMs=2 frames=2 elapsedMs=18.96010 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=1 order=3 mode=B effectiveBudgetMs=2 frames=20 elapsedMs=316.83990 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=1 order=4 mode=A effectiveBudgetMs=2 frames=1 elapsedMs=5.69630 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=2 order=1 mode=D effectiveBudgetMs=2 frames=2 elapsedMs=18.95390 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=2 order=2 mode=A effectiveBudgetMs=2 frames=1 elapsedMs=5.39780 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=2 order=3 mode=C effectiveBudgetMs=2 frames=2 elapsedMs=18.84180 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=2 order=4 mode=B effectiveBudgetMs=2 frames=20 elapsedMs=317.21500 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=3 order=1 mode=A effectiveBudgetMs=2 frames=1 elapsedMs=6.33120 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=3 order=2 mode=B effectiveBudgetMs=2 frames=20 elapsedMs=317.68070 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=3 order=3 mode=D effectiveBudgetMs=2 frames=2 elapsedMs=19.46580 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=3 order=4 mode=C effectiveBudgetMs=2 frames=2 elapsedMs=18.18180 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=4 order=1 mode=B effectiveBudgetMs=2 frames=20 elapsedMs=316.77120 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=4 order=2 mode=C effectiveBudgetMs=2 frames=2 elapsedMs=18.21920 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=4 order=3 mode=A effectiveBudgetMs=2 frames=1 elapsedMs=5.08840 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=4 order=4 mode=D effectiveBudgetMs=2 frames=2 elapsedMs=18.32240 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+PASS process=2 cases=20 instances=400 leftover=0 restored=2
+
+Process Q3
+1920x1080 Direct3D11 NVIDIA GeForce RTX 4070 13th Gen Intel(R) Core(TM) i5-13490F 2022.3.62f3c1 editor=False defaultMS=2
+Hook UnityEngine.PlayerLoop.EarlyUpdate+UpdateAsyncInstantiate
+block=0 order=1 mode=C effectiveBudgetMs=2 frames=2 elapsedMs=19.01950 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=0 order=2 mode=D effectiveBudgetMs=2 frames=2 elapsedMs=17.28400 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=0 order=3 mode=B effectiveBudgetMs=2 frames=20 elapsedMs=316.81440 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=0 order=4 mode=A effectiveBudgetMs=2 frames=1 elapsedMs=6.95180 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=1 order=1 mode=D effectiveBudgetMs=2 frames=2 elapsedMs=18.91890 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=1 order=2 mode=A effectiveBudgetMs=2 frames=1 elapsedMs=7.01500 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=1 order=3 mode=C effectiveBudgetMs=2 frames=2 elapsedMs=18.42950 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=1 order=4 mode=B effectiveBudgetMs=2 frames=20 elapsedMs=317.14120 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=2 order=1 mode=A effectiveBudgetMs=2 frames=1 elapsedMs=6.30350 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=2 order=2 mode=B effectiveBudgetMs=2 frames=20 elapsedMs=317.69060 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=2 order=3 mode=D effectiveBudgetMs=2 frames=2 elapsedMs=18.45780 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=2 order=4 mode=C effectiveBudgetMs=2 frames=2 elapsedMs=20.20370 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=3 order=1 mode=B effectiveBudgetMs=2 frames=20 elapsedMs=317.53100 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=3 order=2 mode=C effectiveBudgetMs=2 frames=2 elapsedMs=19.18960 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=3 order=3 mode=A effectiveBudgetMs=2 frames=1 elapsedMs=6.27690 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=3 order=4 mode=D effectiveBudgetMs=2 frames=2 elapsedMs=17.24720 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=4 order=1 mode=C effectiveBudgetMs=2 frames=2 elapsedMs=18.98230 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=4 order=2 mode=D effectiveBudgetMs=2 frames=2 elapsedMs=19.40040 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=4 order=3 mode=B effectiveBudgetMs=2 frames=20 elapsedMs=317.73870 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=4 order=4 mode=A effectiveBudgetMs=2 frames=1 elapsedMs=5.52830 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+PASS process=3 cases=20 instances=400 leftover=0 restored=2
+
+Process Q4
+1920x1080 Direct3D11 NVIDIA GeForce RTX 4070 13th Gen Intel(R) Core(TM) i5-13490F 2022.3.62f3c1 editor=False defaultMS=2
+Hook UnityEngine.PlayerLoop.EarlyUpdate+UpdateAsyncInstantiate
+block=0 order=1 mode=D effectiveBudgetMs=2 frames=2 elapsedMs=20.27470 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=0 order=2 mode=A effectiveBudgetMs=2 frames=1 elapsedMs=10.81750 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=0 order=3 mode=C effectiveBudgetMs=2 frames=2 elapsedMs=19.35770 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=0 order=4 mode=B effectiveBudgetMs=2 frames=20 elapsedMs=317.28070 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=1 order=1 mode=A effectiveBudgetMs=2 frames=1 elapsedMs=3.88030 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=1 order=2 mode=B effectiveBudgetMs=2 frames=20 elapsedMs=317.65590 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=1 order=3 mode=D effectiveBudgetMs=2 frames=2 elapsedMs=17.72010 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=1 order=4 mode=C effectiveBudgetMs=2 frames=2 elapsedMs=17.33150 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=2 order=1 mode=B effectiveBudgetMs=2 frames=20 elapsedMs=317.79720 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=2 order=2 mode=C effectiveBudgetMs=2 frames=2 elapsedMs=18.13920 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=2 order=3 mode=A effectiveBudgetMs=2 frames=1 elapsedMs=3.00770 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=2 order=4 mode=D effectiveBudgetMs=2 frames=2 elapsedMs=19.03940 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=3 order=1 mode=C effectiveBudgetMs=2 frames=2 elapsedMs=20.03920 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=3 order=2 mode=D effectiveBudgetMs=2 frames=2 elapsedMs=19.50540 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=3 order=3 mode=B effectiveBudgetMs=2 frames=20 elapsedMs=317.30980 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=3 order=4 mode=A effectiveBudgetMs=2 frames=1 elapsedMs=7.82160 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=4 order=1 mode=D effectiveBudgetMs=2 frames=2 elapsedMs=19.77840 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=4 order=2 mode=A effectiveBudgetMs=2 frames=1 elapsedMs=5.83170 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=4 order=3 mode=C effectiveBudgetMs=2 frames=2 elapsedMs=20.07630 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+block=4 order=4 mode=B effectiveBudgetMs=2 frames=20 elapsedMs=316.25350 inactive=20 uniqueBorrow=20 navHealth=20 released=20
+PASS process=4 cases=20 instances=400 leftover=0 restored=2

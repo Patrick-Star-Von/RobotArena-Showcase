@@ -1,0 +1,48 @@
+A1 ABPROBE 1920x1080 Direct3D11 NVIDIA GeForce RTX 4070 13th Gen Intel(R) Core(TM) i5-13490F 2022.3.62f3c1 False
+A1 ABPROBE sampled menu
+A1 ABPROBE pool Enemy_MechanicalGolem_01(Clone)=1 Enemy_robot(Clone)=4 Enemy_sniper(Clone)=2 handles=3
+A1 ABPROBE sampled battle
+A1 ABPROBE PASS Enemy_MechanicalGolem_01(Clone)=1 Enemy_robot(Clone)=4 Enemy_sniper(Clone)=2; combat=False; enemy bundles after unload=0
+A2 ABPROBE 1920x1080 Direct3D11 NVIDIA GeForce RTX 4070 13th Gen Intel(R) Core(TM) i5-13490F 2022.3.62f3c1 False
+A2 ABPROBE sampled menu
+A2 ABPROBE pool Enemy_MechanicalGolem_01(Clone)=1 Enemy_robot(Clone)=4 Enemy_sniper(Clone)=2 handles=3
+A2 ABPROBE sampled battle
+A2 ABPROBE PASS Enemy_MechanicalGolem_01(Clone)=1 Enemy_robot(Clone)=4 Enemy_sniper(Clone)=2; combat=False; enemy bundles after unload=0
+A3 ABPROBE 1920x1080 Direct3D11 NVIDIA GeForce RTX 4070 13th Gen Intel(R) Core(TM) i5-13490F 2022.3.62f3c1 False
+A3 ABPROBE sampled menu
+A3 ABPROBE pool Enemy_MechanicalGolem_01(Clone)=1 Enemy_robot(Clone)=4 Enemy_sniper(Clone)=2 handles=3
+A3 ABPROBE sampled battle
+A3 ABPROBE PASS Enemy_MechanicalGolem_01(Clone)=1 Enemy_robot(Clone)=4 Enemy_sniper(Clone)=2; combat=False; enemy bundles after unload=0
+B1 ABPROBE 1920x1080 Direct3D11 NVIDIA GeForce RTX 4070 13th Gen Intel(R) Core(TM) i5-13490F 2022.3.62f3c1 False
+B1 ABPROBE sampled menu
+B1 ABPROBE pool Enemy_MechanicalGolem_01(Clone)=1 Enemy_robot(Clone)=4 Enemy_sniper(Clone)=2 handles=3
+B1 ABPROBE sampled battle
+B1 ABPROBE PASS Enemy_MechanicalGolem_01(Clone)=1 Enemy_robot(Clone)=4 Enemy_sniper(Clone)=2; combat=False; enemy bundles after unload=0
+B2 ABPROBE 1920x1080 Direct3D11 NVIDIA GeForce RTX 4070 13th Gen Intel(R) Core(TM) i5-13490F 2022.3.62f3c1 False
+B2 ABPROBE sampled menu
+B2 ABPROBE pool Enemy_MechanicalGolem_01(Clone)=1 Enemy_robot(Clone)=4 Enemy_sniper(Clone)=2 handles=3
+B2 ABPROBE sampled battle
+B2 ABPROBE PASS Enemy_MechanicalGolem_01(Clone)=1 Enemy_robot(Clone)=4 Enemy_sniper(Clone)=2; combat=False; enemy bundles after unload=0
+B3 ABPROBE 1920x1080 Direct3D11 NVIDIA GeForce RTX 4070 13th Gen Intel(R) Core(TM) i5-13490F 2022.3.62f3c1 False
+B3 ABPROBE sampled menu
+B3 ABPROBE pool Enemy_MechanicalGolem_01(Clone)=1 Enemy_robot(Clone)=4 Enemy_sniper(Clone)=2 handles=3
+B3 ABPROBE sampled battle
+B3 ABPROBE PASS Enemy_MechanicalGolem_01(Clone)=1 Enemy_robot(Clone)=4 Enemy_sniper(Clone)=2; combat=False; enemy bundles after unload=0
+A_combat ABPROBE 1920x1080 Direct3D11 NVIDIA GeForce RTX 4070 13th Gen Intel(R) Core(TM) i5-13490F 2022.3.62f3c1 False
+A_combat ABPROBE sampled menu
+A_combat ABPROBE pool Enemy_MechanicalGolem_01(Clone)=1 Enemy_robot(Clone)=4 Enemy_sniper(Clone)=2 handles=3
+A_combat ABPROBE sampled battle
+A_combat ABPROBE wave 1 Enemy_robot(Clone) Enemy_robot(Clone) Enemy_robot(Clone)
+A_combat ABPROBE wave 2 Enemy_robot(Clone) Enemy_robot(Clone) Enemy_robot(Clone) Enemy_sniper(Clone) Enemy_sniper(Clone) Enemy_robot(Clone)
+A_combat ABPROBE wave 3 Enemy_MechanicalGolem_01(Clone) Enemy_sniper(Clone) Enemy_robot(Clone) Enemy_robot(Clone) Enemy_robot(Clone)
+A_combat ABPROBE victory
+A_combat ABPROBE PASS Enemy_MechanicalGolem_01(Clone)=1 Enemy_robot(Clone)=4 Enemy_sniper(Clone)=2; combat=True; enemy bundles after unload=0
+B_combat ABPROBE 1920x1080 Direct3D11 NVIDIA GeForce RTX 4070 13th Gen Intel(R) Core(TM) i5-13490F 2022.3.62f3c1 False
+B_combat ABPROBE sampled menu
+B_combat ABPROBE pool Enemy_MechanicalGolem_01(Clone)=1 Enemy_robot(Clone)=4 Enemy_sniper(Clone)=2 handles=3
+B_combat ABPROBE sampled battle
+B_combat ABPROBE wave 1 Enemy_robot(Clone) Enemy_robot(Clone) Enemy_robot(Clone)
+B_combat ABPROBE wave 2 Enemy_robot(Clone) Enemy_robot(Clone) Enemy_robot(Clone) Enemy_sniper(Clone) Enemy_sniper(Clone) Enemy_robot(Clone)
+B_combat ABPROBE wave 3 Enemy_MechanicalGolem_01(Clone) Enemy_sniper(Clone) Enemy_robot(Clone) Enemy_robot(Clone) Enemy_robot(Clone)
+B_combat ABPROBE victory
+B_combat ABPROBE PASS Enemy_MechanicalGolem_01(Clone)=1 Enemy_robot(Clone)=4 Enemy_sniper(Clone)=2; combat=True; enemy bundles after unload=0

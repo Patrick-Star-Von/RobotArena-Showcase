@@ -1,0 +1,11 @@
+unity=2022.3.62f3c1
+cpu=13th Gen Intel(R) Core(TM) i5-13490F
+gpu=NVIDIA GeForce RTX 4070
+api=Direct3D11
+resolution=1920x1080
+fps=60
+count=20
+robot_transforms=58
+robot_components=82
+lean_transforms=56
+lean_components=75

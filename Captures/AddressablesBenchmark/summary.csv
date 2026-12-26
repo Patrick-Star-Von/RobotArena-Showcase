@@ -1,0 +1,3 @@
+﻿variant,bundles,allBundles,onlyEnemy,aa,dupes,dupobjects,dupcopies,playerOverlaps,menu_allocated_bytes,menu_reserved_bytes,menu_mono_bytes,menu_texture_bytes,menu_graphics_bytes,battle_allocated_bytes,battle_reserved_bytes,battle_mono_bytes,battle_texture_bytes,battle_graphics_bytes,delta_allocated_bytes,delta_reserved_bytes,delta_mono_bytes,delta_texture_bytes,delta_graphics_bytes
+A,4,7378027,7333006,7399947,13,35,64,35,61311000,207769600,1073152,5964001,22735277,120663659,243216384,1826816,20207225,51225501,59352627,35446784,753664,14243224,28490224
+B,5,6173994,6128973,6202132,0,0,0,36,61311000,207769600,1073152,5964001,22735277,117729228,243216384,1843200,17279937,47529261,56418228,35446784,770048,11315936,24793984

@@ -1,0 +1,152 @@
+Build check: WAVEBUILD PASS B bundles=5 direct=0
+eac6751e9306da8bd6c393df8d172fe4_unitybuiltinshaders_2399a1839353ba5af3a1284876db06bf.bundle	45021
+enemyshared_assets_all_739a67c1a3d285683e8daf5b771fda63.bundle	3706713
+enemy_mechanicalgolem_01.prefab_c0b59a3a52bbf8b09f055c7633924de7.bundle	1330547
+enemy_robot.prefab_b859de2b04c4342ef6264d90ba3d87a3.bundle	590078
+enemy_sniper.prefab_42df24e77ab5002ae962b74869bed003.bundle	501636
+RobotArena.exe SHA256 fa01ccdbaa5f74c777609235b99ba8988285b2bf0754445e85bba268b2e61eb7
+RobotArena_Data\Managed\Assembly-CSharp.dll SHA256 df55929f1749ab563fafaa215fa30ae5054edfd11f75ae87ac6755145c23af07
+
+AllActual1
+1920x1080 Direct3D11 NVIDIA GeForce RTX 4070 13th Gen Intel(R) Core(TM) i5-13490F 2022.3.62f3c1 editor=False
+scripted player HP=10000 control=disabled
+wave=1 robots=3 snipers=0 golems=0 activeOnNavMesh=3 misses=0
+wave=2 robots=4 snipers=2 golems=0 activeOnNavMesh=6 misses=3
+wave=3 robots=3 snipers=1 golems=1 activeOnNavMesh=5 misses=3
+ahead=False stress=False maxWarm=7 warmTotal=7 maxSpawn=4 spawned=14 misses=3 inactive=10 pending=0 bundles=5
+PASS victory=1 leakedBundles=0 handles=0
+
+AheadActual1
+1920x1080 Direct3D11 NVIDIA GeForce RTX 4070 13th Gen Intel(R) Core(TM) i5-13490F 2022.3.62f3c1 editor=False
+scripted player HP=10000 control=disabled
+wave=1 robots=3 snipers=0 golems=0 activeOnNavMesh=3 misses=0
+wave=2 robots=4 snipers=2 golems=0 activeOnNavMesh=6 misses=3
+wave=3 robots=3 snipers=1 golems=1 activeOnNavMesh=5 misses=3
+ahead=True stress=False maxWarm=1 warmTotal=7 maxSpawn=4 spawned=14 misses=3 inactive=10 pending=0 bundles=5
+PASS victory=1 leakedBundles=0 handles=0
+
+AheadStress1
+1920x1080 Direct3D11 NVIDIA GeForce RTX 4070 13th Gen Intel(R) Core(TM) i5-13490F 2022.3.62f3c1 editor=False
+scripted player HP=10000 control=disabled
+wave=1 robots=20 snipers=0 golems=0 activeOnNavMesh=20 misses=0
+wave=2 robots=15 snipers=5 golems=0 activeOnNavMesh=20 misses=15
+wave=3 robots=10 snipers=5 golems=5 activeOnNavMesh=20 misses=15
+ahead=True stress=True maxWarm=1 warmTotal=30 maxSpawn=4 spawned=60 misses=15 inactive=45 pending=0 bundles=5
+PASS victory=1 leakedBundles=0 handles=0
+
+AllStress1
+1920x1080 Direct3D11 NVIDIA GeForce RTX 4070 13th Gen Intel(R) Core(TM) i5-13490F 2022.3.62f3c1 editor=False
+scripted player HP=10000 control=disabled
+wave=1 robots=20 snipers=0 golems=0 activeOnNavMesh=20 misses=0
+wave=2 robots=15 snipers=5 golems=0 activeOnNavMesh=20 misses=15
+wave=3 robots=10 snipers=5 golems=5 activeOnNavMesh=20 misses=15
+ahead=False stress=True maxWarm=30 warmTotal=30 maxSpawn=4 spawned=60 misses=15 inactive=45 pending=0 bundles=5
+PASS victory=1 leakedBundles=0 handles=0
+
+AllStress2
+1920x1080 Direct3D11 NVIDIA GeForce RTX 4070 13th Gen Intel(R) Core(TM) i5-13490F 2022.3.62f3c1 editor=False
+scripted player HP=10000 control=disabled
+wave=1 robots=20 snipers=0 golems=0 activeOnNavMesh=20 misses=0
+wave=2 robots=15 snipers=5 golems=0 activeOnNavMesh=20 misses=15
+wave=3 robots=10 snipers=5 golems=5 activeOnNavMesh=20 misses=15
+ahead=False stress=True maxWarm=30 warmTotal=30 maxSpawn=4 spawned=60 misses=15 inactive=45 pending=0 bundles=5
+PASS victory=1 leakedBundles=0 handles=0
+
+AheadStress2
+1920x1080 Direct3D11 NVIDIA GeForce RTX 4070 13th Gen Intel(R) Core(TM) i5-13490F 2022.3.62f3c1 editor=False
+scripted player HP=10000 control=disabled
+wave=1 robots=20 snipers=0 golems=0 activeOnNavMesh=20 misses=0
+wave=2 robots=15 snipers=5 golems=0 activeOnNavMesh=20 misses=15
+wave=3 robots=10 snipers=5 golems=5 activeOnNavMesh=20 misses=15
+ahead=True stress=True maxWarm=1 warmTotal=30 maxSpawn=4 spawned=60 misses=15 inactive=45 pending=0 bundles=5
+PASS victory=1 leakedBundles=0 handles=0
+
+AheadActual2
+1920x1080 Direct3D11 NVIDIA GeForce RTX 4070 13th Gen Intel(R) Core(TM) i5-13490F 2022.3.62f3c1 editor=False
+scripted player HP=10000 control=disabled
+wave=1 robots=3 snipers=0 golems=0 activeOnNavMesh=3 misses=0
+wave=2 robots=4 snipers=2 golems=0 activeOnNavMesh=6 misses=3
+wave=3 robots=3 snipers=1 golems=1 activeOnNavMesh=5 misses=3
+ahead=True stress=False maxWarm=1 warmTotal=7 maxSpawn=4 spawned=14 misses=3 inactive=10 pending=0 bundles=5
+PASS victory=1 leakedBundles=0 handles=0
+
+AllActual2
+1920x1080 Direct3D11 NVIDIA GeForce RTX 4070 13th Gen Intel(R) Core(TM) i5-13490F 2022.3.62f3c1 editor=False
+scripted player HP=10000 control=disabled
+wave=1 robots=3 snipers=0 golems=0 activeOnNavMesh=3 misses=0
+wave=2 robots=4 snipers=2 golems=0 activeOnNavMesh=6 misses=3
+wave=3 robots=3 snipers=1 golems=1 activeOnNavMesh=5 misses=3
+ahead=False stress=False maxWarm=7 warmTotal=7 maxSpawn=4 spawned=14 misses=3 inactive=10 pending=0 bundles=5
+PASS victory=1 leakedBundles=0 handles=0
+
+AllStress3
+1920x1080 Direct3D11 NVIDIA GeForce RTX 4070 13th Gen Intel(R) Core(TM) i5-13490F 2022.3.62f3c1 editor=False
+scripted player HP=10000 control=disabled
+wave=1 robots=20 snipers=0 golems=0 activeOnNavMesh=20 misses=0
+wave=2 robots=15 snipers=5 golems=0 activeOnNavMesh=20 misses=15
+wave=3 robots=10 snipers=5 golems=5 activeOnNavMesh=20 misses=15
+ahead=False stress=True maxWarm=30 warmTotal=30 maxSpawn=4 spawned=60 misses=15 inactive=45 pending=0 bundles=5
+PASS victory=1 leakedBundles=0 handles=0
+
+AheadStress3
+1920x1080 Direct3D11 NVIDIA GeForce RTX 4070 13th Gen Intel(R) Core(TM) i5-13490F 2022.3.62f3c1 editor=False
+scripted player HP=10000 control=disabled
+wave=1 robots=20 snipers=0 golems=0 activeOnNavMesh=20 misses=0
+wave=2 robots=15 snipers=5 golems=0 activeOnNavMesh=20 misses=15
+wave=3 robots=10 snipers=5 golems=5 activeOnNavMesh=20 misses=15
+ahead=True stress=True maxWarm=1 warmTotal=30 maxSpawn=4 spawned=60 misses=15 inactive=45 pending=0 bundles=5
+PASS victory=1 leakedBundles=0 handles=0
+
+AheadActual3
+1920x1080 Direct3D11 NVIDIA GeForce RTX 4070 13th Gen Intel(R) Core(TM) i5-13490F 2022.3.62f3c1 editor=False
+scripted player HP=10000 control=disabled
+wave=1 robots=3 snipers=0 golems=0 activeOnNavMesh=3 misses=0
+wave=2 robots=4 snipers=2 golems=0 activeOnNavMesh=6 misses=3
+wave=3 robots=3 snipers=1 golems=1 activeOnNavMesh=5 misses=3
+ahead=True stress=False maxWarm=1 warmTotal=7 maxSpawn=4 spawned=14 misses=3 inactive=10 pending=0 bundles=5
+PASS victory=1 leakedBundles=0 handles=0
+
+AllActual3
+1920x1080 Direct3D11 NVIDIA GeForce RTX 4070 13th Gen Intel(R) Core(TM) i5-13490F 2022.3.62f3c1 editor=False
+scripted player HP=10000 control=disabled
+wave=1 robots=3 snipers=0 golems=0 activeOnNavMesh=3 misses=0
+wave=2 robots=4 snipers=2 golems=0 activeOnNavMesh=6 misses=3
+wave=3 robots=3 snipers=1 golems=1 activeOnNavMesh=5 misses=3
+ahead=False stress=False maxWarm=7 warmTotal=7 maxSpawn=4 spawned=14 misses=3 inactive=10 pending=0 bundles=5
+PASS victory=1 leakedBundles=0 handles=0
+
+AllActual4
+1920x1080 Direct3D11 NVIDIA GeForce RTX 4070 13th Gen Intel(R) Core(TM) i5-13490F 2022.3.62f3c1 editor=False
+scripted player HP=10000 control=disabled
+wave=1 robots=3 snipers=0 golems=0 activeOnNavMesh=3 misses=0
+wave=2 robots=4 snipers=2 golems=0 activeOnNavMesh=6 misses=3
+wave=3 robots=3 snipers=1 golems=1 activeOnNavMesh=5 misses=3
+ahead=False stress=False maxWarm=7 warmTotal=7 maxSpawn=4 spawned=14 misses=3 inactive=10 pending=0 bundles=5
+PASS victory=1 leakedBundles=0 handles=0
+
+AheadActual4
+1920x1080 Direct3D11 NVIDIA GeForce RTX 4070 13th Gen Intel(R) Core(TM) i5-13490F 2022.3.62f3c1 editor=False
+scripted player HP=10000 control=disabled
+wave=1 robots=3 snipers=0 golems=0 activeOnNavMesh=3 misses=0
+wave=2 robots=4 snipers=2 golems=0 activeOnNavMesh=6 misses=3
+wave=3 robots=3 snipers=1 golems=1 activeOnNavMesh=5 misses=3
+ahead=True stress=False maxWarm=1 warmTotal=7 maxSpawn=4 spawned=14 misses=3 inactive=10 pending=0 bundles=5
+PASS victory=1 leakedBundles=0 handles=0
+
+AheadStress4
+1920x1080 Direct3D11 NVIDIA GeForce RTX 4070 13th Gen Intel(R) Core(TM) i5-13490F 2022.3.62f3c1 editor=False
+scripted player HP=10000 control=disabled
+wave=1 robots=20 snipers=0 golems=0 activeOnNavMesh=20 misses=0
+wave=2 robots=15 snipers=5 golems=0 activeOnNavMesh=20 misses=15
+wave=3 robots=10 snipers=5 golems=5 activeOnNavMesh=20 misses=15
+ahead=True stress=True maxWarm=1 warmTotal=30 maxSpawn=4 spawned=60 misses=15 inactive=45 pending=0 bundles=5
+PASS victory=1 leakedBundles=0 handles=0
+
+AllStress4
+1920x1080 Direct3D11 NVIDIA GeForce RTX 4070 13th Gen Intel(R) Core(TM) i5-13490F 2022.3.62f3c1 editor=False
+scripted player HP=10000 control=disabled
+wave=1 robots=20 snipers=0 golems=0 activeOnNavMesh=20 misses=0
+wave=2 robots=15 snipers=5 golems=0 activeOnNavMesh=20 misses=15
+wave=3 robots=10 snipers=5 golems=5 activeOnNavMesh=20 misses=15
+ahead=False stress=True maxWarm=30 warmTotal=30 maxSpawn=4 spawned=60 misses=15 inactive=45 pending=0 bundles=5
+PASS victory=1 leakedBundles=0 handles=0
