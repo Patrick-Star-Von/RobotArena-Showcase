@@ -16,7 +16,7 @@ Unity 第三人称 Roguelite 动作游戏。每波开战前，从三张随机强
 
 WASD 移动，Shift 奔跑，鼠标转动视角，连续点击左键接续攻击，Esc 暂停。设置菜单支持改键与音量调整。
 
-## 从一次命中读懂战斗系统
+## 战斗系统
 
 [攻击状态](Assets/Code/Player/PlayerAttackState.cs)的计时器与动画使用同一攻速倍率。攻击窗口打开时，[武器](Assets/Code/Combat/Weapon.cs#L41-L54)用集合记录已经命中的目标，避免一次挥击对同一敌人重复结算。受击或死亡打断攻击时，退出状态会关闭碰撞判定和拖尾。
 
@@ -24,13 +24,13 @@ WASD 移动，Shift 奔跑，鼠标转动视角，连续点击左键接续攻击
 
 [强化抽取与应用](Assets/Code/Mgrs/WaveUpgrades.cs) · [重建结算链](Assets/Code/Player/PlayerCombat.cs#L51-L74) · [低血量增伤](Assets/Code/Combat/LowHealthBonus.cs) · [击杀回血](Assets/Code/Combat/HealOnKill.cs) · [生命与死亡事件](Assets/Code/Combat/Health.cs)
 
-## 下一波敌人什么时候准备好
+## 敌人刷新
 
 正式关卡三波分别生成 **3、6、5** 只敌人，每帧最多激活 4 只。当前波刷完后，[BattleManager](Assets/Code/Mgrs/BattleManager.cs#L122-L135) 在战斗期间提前加载下一波的预制体，并由 [PoolManager](Assets/Code/Mgrs/PoolManager.cs#L50-L74) 异步补足实例。
 
 敌人生命归零时会退出存活名单，死亡动画和溶解结束后才能回池。因此，提前准备时统计空闲和已借出的实例，下一波选卡前再按**实际空闲数**补齐缺口。[生成、死亡与回收代码](Assets/Code/Mgrs/BattleManager.cs#L266-L285) · [正式场景验证记录](Captures/BattleSpawnValidation/Report.md)
 
-### 同时准备 20 只机器人，需要等多久？
+### 同时准备20个敌人的压力测试
 
 独立 Windows 开发版使用已加载的预制体，从空池开始，四组共 128 轮。下表列出各轮完成历时和单帧主线程预热峰值的中位数。两组异步实验的实际预算均为 2 ms，合并统计。
 
